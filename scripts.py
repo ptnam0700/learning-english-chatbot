@@ -28,20 +28,43 @@ def fetch_chat_response(messages: list) -> str:
 st.set_page_config(page_title="Vocab Chatbot", layout="wide")
 st.title("📚 English Vocabulary Learning Chatbot")
 
-# Initialize session state for conversation history
+# Language selector
+lang = st.selectbox(
+    "Chọn ngôn ngữ đầu ra / Select output language:",
+    ["Vietnamese", "English"]
+)
+
+# Initialize session state for conversation history with dynamic system message
 if "history" not in st.session_state:
-    system_msg = {
-        "role": "system",
-        "content": (
+    if lang == "Vietnamese":
+        system_content = (
             "Bạn là trợ lý hữu ích chuyên về học từ vựng tiếng Anh. "
-            "Tôi sẽ nhập từ mới, và bạn trả lời bằng tiếng Việt bao gồm:\n"
-            "1. Định nghĩa rõ ràng của từ\n"
-            "2. Hai câu ví dụ: một câu ngữ cảnh hàng ngày, một câu ngữ cảnh IELTS\n"
-            "3. Danh sách từ đồng nghĩa\n"
-            "4. Danh sách từ trái nghĩa"
+            "Mỗi khi tôi nhập một từ, bạn hãy trả lời bằng ngôn ngữ đã chọn và bao gồm các thông tin sau: \n"
+            "- Word: từ gốc; \n"
+            "- Level: trình độ (A1, A2, B1, B2, C1,...); \n"
+            "- Frequency: mức độ phổ biến (High/Medium/Low); \n"
+            "- Part of Speech: loại từ (danh từ, động từ,...); \n"
+            "- Definition: định nghĩa ngắn gọn; \n"
+            "- Example Sentences: hai câu ví dụ — một câu ngữ cảnh hàng ngày, một câu ngữ cảnh IELTS; \n"
+            "- Related Collocations/Phrasal Verbs: liệt kê collocation hoặc phrasal verb liên quan nếu có; \n"
+            "- Synonyms: danh sách từ đồng nghĩa; \n"
+            "- Antonyms: danh sách từ trái nghĩa."
         )
-    }
-    st.session_state.history = [system_msg]
+    else:
+        system_content = (
+            "You are a helpful assistant specialized in English vocabulary learning. "
+            "Whenever I input a word, please respond in the chosen language and include the following information: \n"
+            "- Word: the base form of the word; \n"
+            "- Level: proficiency level (A1, A2, B1, B2, C1,...); \n"
+            "- Frequency: popularity level (High/Medium/Low); \n"
+            "- Part of Speech: part of speech (noun, verb,...); \n"
+            "- Definition: a concise definition; \n"
+            "- Example Sentences: two example sentences — one in daily context, one in IELTS context; \n"
+            "- Related Collocations/Phrasal Verbs: list any related collocations or phrasal verbs; \n"
+            "- Synonyms: list of synonyms; \n"
+            "- Antonyms: list of antonyms."
+        )
+    st.session_state.history = [{"role": "system", "content": system_content}]
 
 # Display chat history
 for msg in st.session_state.history[1:]:
@@ -51,12 +74,12 @@ for msg in st.session_state.history[1:]:
         st.chat_message("assistant").write(msg["content"])
 
 # User input
-user_input = st.chat_input("Nhập từ hoặc hỏi thêm về từ vựng...")
+user_input = st.chat_input("Nhập từ hoặc hỏi thêm về từ vựng... / Enter word or ask for more...")
 if user_input:
     # Append user message
     st.session_state.history.append({"role": "user", "content": user_input})
     # Get assistant response
-    with st.spinner("AI đang suy nghĩ..."):
+    with st.spinner("AI đang suy nghĩ... / AI is thinking..."):
         reply = fetch_chat_response(st.session_state.history)
     # Append assistant message
     st.session_state.history.append({"role": "assistant", "content": reply})
