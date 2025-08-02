@@ -1,0 +1,371 @@
+# Chatbot Hỗ Trợ Học Từ Mới Tiếng Anh
+
+> Một ứng dụng chatbot tương tác, giúp người học tra cứu và ghi nhớ từ vựng tiếng Anh một cách linh hoạt và cá nhân hóa.
+
+---
+
+## 🚀 Tính năng chính (Phiên bản 1.0)
+
+* **Tra cứu từ**
+
+  * Nhập 1 từ bằng tiếng Anh.
+  * Kết quả hiển thị:
+
+    * Định nghĩa (Tiếng Anh và/hoặc Tiếng Việt).# Chatbot Hỗ Trợ Học Từ Mới Tiếng Anh
+
+> Một ứng dụng chatbot tương tác, giúp người học tra cứu và ghi nhớ từ vựng tiếng Anh một cách linh hoạt và cá nhân hóa.
+
+---
+
+## 🚀 Tính năng chính (Phiên bản 1.0)
+
+* **Tra cứu từ**
+
+  * Nhập 1 từ bằng tiếng Anh.
+  * Kết quả hiển thị:
+
+    * Định nghĩa (Tiếng Anh và/hoặc Tiếng Việt).
+    * Từ đồng nghĩa & trái nghĩa.
+    * Ví dụ ngữ cảnh hàng ngày (Daily Life) & ví dụ IELTS.
+    * Tần suất sử dụng (frequency).
+
+---
+
+## 🎯 Tính năng mở rộng (Roadmap)
+
+* **Word list cá nhân hóa**
+
+  * Thêm/bỏ từ vào danh sách riêng, quản lý tiến độ học.
+* **Notification hàng ngày**
+
+  * Nhắc học từ ngẫu nhiên theo lịch.
+* **Flashcard**
+
+  * Tự động tạo flashcard dựa trên word list.
+* **Gợi ý từ mới**
+
+  * Đề xuất từ phù hợp trình độ & chủ đề học.
+
+---
+
+## 🏗️ Kiến trúc & Công nghệ
+
+* **Frontend**: Next.js (React)
+* **Backend**: Python (FastAPI hoặc Flask)
+* **API AI**: OpenAI / Azure OpenAI
+* **Database**: PostgreSQL hoặc MongoDB
+* **Triển khai**:
+
+  * Frontend: Vercel
+  * Backend: Heroku hoặc Azure App Service
+
+---
+
+## 📥 Cài đặt & Khởi chạy
+
+1. Clone repo:
+
+   ```bash
+   git clone https://github.com/your-org/chatbot-hoc-tu-moi.git
+   cd chatbot-hoc-tu-moi
+   ```
+2. Thiết lập biến môi trường:
+
+   ```bash
+   cp .env.example .env
+   # Điền AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, DATABASE_URL...
+   ```
+3. Cài đặt dependencies:
+
+   * Frontend:
+
+     ```bash
+     cd frontend
+     npm install
+     ```
+   * Backend:
+
+     ```bash
+     cd backend
+     pip install -r requirements.txt
+     ```
+4. Chạy ứng dụng:
+
+   * Backend:
+
+     ```bash
+     uvicorn app.main:app --reload
+     ```
+   * Frontend:
+
+     ```bash
+     npm run dev
+     ```
+5. Truy cập: `http://localhost:3000`
+
+---
+
+## 🗂️ Cấu trúc thư mục
+
+```
+├── frontend/           # Next.js React app
+│   ├── pages/
+│   ├── components/
+│   └── public/
+├── backend/            # FastAPI app
+│   ├── app/
+│   ├── models/
+│   └── services/
+├── README.md           # Tập tin hướng dẫn này
+└── .env.example        # Mẫu biến môi trường
+```
+
+---
+
+## 🤝 Đóng góp
+
+1. Fork repository
+2. Tạo branch feature: `git checkout -b feature/your-feature`
+3. Commit thay đổi: \`git commit -m 'Add new feature'
+4. Push đến branch: `git push origin feature/your-feature`
+5. Mở Pull Request và chờ review.
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. Xem `LICENSE` để biết chi tiết.
+# Chatbot Hỗ Trợ Học Từ Mới Tiếng Anh
+
+> Một ứng dụng chatbot tương tác, giúp người học tra cứu và ghi nhớ từ vựng tiếng Anh một cách linh hoạt và cá nhân hóa.
+
+---
+
+## 🚀 Tính năng chính (Phiên bản 1.0)
+
+* **Tra cứu từ**
+
+  * Nhập 1 từ bằng tiếng Anh.
+  * Kết quả hiển thị:
+
+    * Định nghĩa (Tiếng Anh và/hoặc Tiếng Việt).
+    * Từ đồng nghĩa & trái nghĩa.
+    * Ví dụ ngữ cảnh hàng ngày (Daily Life) & ví dụ IELTS.
+    * Tần suất sử dụng (frequency).
+
+---
+
+## 🎯 Tính năng mở rộng (Roadmap)
+
+* **Word list cá nhân hóa**
+
+  * Thêm/bỏ từ vào danh sách riêng, quản lý tiến độ học.
+* **Notification hàng ngày**
+
+  * Nhắc học từ ngẫu nhiên theo lịch.
+* **Flashcard**
+
+  * Tự động tạo flashcard dựa trên word list.
+* **Gợi ý từ mới**
+
+  * Đề xuất từ phù hợp trình độ & chủ đề học.
+
+---
+
+## 🏗️ Kiến trúc & Công nghệ
+
+* **Frontend**: Next.js (React)
+* **Backend**: Python (FastAPI hoặc Flask)
+* **API AI**: OpenAI / Azure OpenAI
+* **Database**: PostgreSQL hoặc MongoDB
+* **Triển khai**:
+
+  * Frontend: Vercel
+  * Backend: Heroku hoặc Azure App Service
+
+---
+
+## 📥 Cài đặt & Khởi chạy
+
+1. Clone repo:
+
+   ```bash
+   git clone https://github.com/your-org/chatbot-hoc-tu-moi.git
+   cd chatbot-hoc-tu-moi
+   ```
+2. Thiết lập biến môi trường:
+
+   ```bash
+   cp .env.example .env
+   # Điền AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, DATABASE_URL...
+   ```
+3. Cài đặt dependencies:
+
+   * Frontend:
+
+     ```bash
+     cd frontend
+     npm install
+     ```
+   * Backend:
+
+     ```bash
+     cd backend
+     pip install -r requirements.txt
+     ```
+4. Chạy ứng dụng:
+
+   * Backend:
+
+     ```bash
+     uvicorn app.main:app --reload
+     ```
+   * Frontend:
+
+     ```bash
+     npm run dev
+     ```
+5. Truy cập: `http://localhost:3000`
+
+---
+
+## 🗂️ Cấu trúc thư mục
+
+```
+├── frontend/           # Next.js React app
+│   ├── pages/
+│   ├── components/
+│   └── public/
+├── backend/            # FastAPI app
+│   ├── app/
+│   ├── models/
+│   └── services/
+├── README.md           # Tập tin hướng dẫn này
+└── .env.example        # Mẫu biến môi trường
+```
+
+---
+
+## 🤝 Đóng góp
+
+1. Fork repository
+2. Tạo branch feature: `git checkout -b feature/your-feature`
+3. Commit thay đổi: \`git commit -m 'Add new feature'
+4. Push đến branch: `git push origin feature/your-feature`
+5. Mở Pull Request và chờ review.
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. Xem `LICENSE` để biết chi tiết.
+    * Từ đồng nghĩa & trái nghĩa.
+    * Ví dụ ngữ cảnh hàng ngày (Daily Life) & ví dụ IELTS.
+    * Tần suất sử dụng (frequency).
+
+---
+
+## 🎯 Tính năng mở rộng (Roadmap)
+
+* **Word list cá nhân hóa**
+
+  * Thêm/bỏ từ vào danh sách riêng, quản lý tiến độ học.
+* **Notification hàng ngày**
+
+  * Nhắc học từ ngẫu nhiên theo lịch.
+* **Flashcard**
+
+  * Tự động tạo flashcard dựa trên word list.
+* **Gợi ý từ mới**
+
+  * Đề xuất từ phù hợp trình độ & chủ đề học.
+
+---
+
+## 🏗️ Kiến trúc & Công nghệ
+
+* **Frontend**: Next.js (React)
+* **Backend**: Python (FastAPI hoặc Flask)
+* **API AI**: OpenAI / Azure OpenAI
+* **Database**: PostgreSQL hoặc MongoDB
+* **Triển khai**:
+
+  * Frontend: Vercel
+  * Backend: Heroku hoặc Azure App Service
+
+---
+
+## 📥 Cài đặt & Khởi chạy
+
+1. Clone repo:
+
+   ```bash
+   git clone https://github.com/your-org/chatbot-hoc-tu-moi.git
+   cd chatbot-hoc-tu-moi
+   ```
+2. Thiết lập biến môi trường:
+
+   ```bash
+   cp .env.example .env
+   # Điền AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, DATABASE_URL...
+   ```
+3. Cài đặt dependencies:
+
+   * Frontend:
+
+     ```bash
+     cd frontend
+     npm install
+     ```
+   * Backend:
+
+     ```bash
+     cd backend
+     pip install -r requirements.txt
+     ```
+4. Chạy ứng dụng:
+
+   * Backend:
+
+     ```bash
+     uvicorn app.main:app --reload
+     ```
+   * Frontend:
+
+     ```bash
+     npm run dev
+     ```
+5. Truy cập: `http://localhost:3000`
+
+---
+
+## 🗂️ Cấu trúc thư mục
+
+```
+├── frontend/           # Next.js React app
+│   ├── pages/
+│   ├── components/
+│   └── public/
+├── backend/            # FastAPI app
+│   ├── app/
+│   ├── models/
+│   └── services/
+├── README.md           # Tập tin hướng dẫn này
+└── .env.example        # Mẫu biến môi trường
+```
+
+---
+
+## 🤝 Đóng góp
+
+1. Fork repository
+2. Tạo branch feature: `git checkout -b feature/your-feature`
+3. Commit thay đổi: \`git commit -m 'Add new feature'
+4. Push đến branch: `git push origin feature/your-feature`
+5. Mở Pull Request và chờ review.
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. Xem `LICENSE` để biết chi tiết.

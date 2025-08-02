@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Environment variables
+.env
+
+# MacOS
+.DS_Store
